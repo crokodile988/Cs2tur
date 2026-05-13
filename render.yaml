@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: cs2-tournament
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false          # вводишь вручную в dashboard
+      - key: ADMIN_ID
+        sync: false          # твой Telegram ID (узнать: @userinfobot)
+      - key: APP_URL
+        sync: false          # https://cs2-tournament.onrender.com (вставить после деплоя)
